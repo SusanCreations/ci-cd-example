@@ -1,8 +1,19 @@
+# The workflow's name. You can call it anything
 name: hello-world
+
+# Run this every time you push code
 on: push
+
+# The work to do
 jobs:
+  # One job, called my-job
   my-job:
+    # Run it on a free online computer (Ubuntu Linux)
     runs-on: ubuntu-latest
+
+    # The list of things the job does
     steps:
+      # Step name
       - name: my-step
+        # Print "Hello World!"
         run: echo "Hello World!"
